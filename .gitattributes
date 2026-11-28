@@ -3,3 +3,6 @@
 *.jpeg binary
 *.pdf binary
 *.mp4 binary
+*.svg text
+*.xml text
+*.txt text
